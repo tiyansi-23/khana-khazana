@@ -1,0 +1,26 @@
+# Environment variables
+.env
+
+# Database credentials with hardcoded values
+config/dbcon.php
+
+# Uploaded images
+img/*
+!img/.gitkeep
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
